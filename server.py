@@ -982,9 +982,17 @@ def route_principals_to_global_administrators():
     return run_query(query)
 
 
-
-if __name__ == '__main__':
+def main():
     try:
         mcp.run(transport='stdio')
     except Exception as e:
         print(f"啟動 MCP 服務器時發生錯誤: {e}")
+
+def main():
+    try:
+        mcp.run(transport='stdio')
+    except Exception as e:
+        print(f"啟動 MCP 服務器時發生錯誤: {e}")
+
+if __name__ == '__main__':
+    main()

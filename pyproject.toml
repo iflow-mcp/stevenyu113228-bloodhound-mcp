@@ -1,5 +1,5 @@
 [project]
-name = "bloodhound-mcp"
+name = "iflow-mcp_stevenyu113228_bloodhound-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "mcp[cli]>=1.6.0",
     "neo4j>=5.28.1",
 ]
+
+[project.scripts]
+bloodhound-mcp = "server:main"
